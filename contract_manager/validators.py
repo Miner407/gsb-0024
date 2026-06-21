@@ -42,3 +42,10 @@ def days_until_expiry(end_date):
     end = datetime.strptime(end_date, DATE_FORMAT).date()
     today = date.today()
     return (end - today).days
+
+
+def validate_risk_level(risk_level):
+    from .db import VALID_RISK_LEVELS
+    if risk_level not in VALID_RISK_LEVELS:
+        raise ValueError(f"无效风险级别: {risk_level}，有效值为: {VALID_RISK_LEVELS}")
+    return risk_level

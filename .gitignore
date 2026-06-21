@@ -1,0 +1,8 @@
+data/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+exports/
+reminder.md
+contracts.md
